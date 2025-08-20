@@ -1,0 +1,80 @@
+
+
+  .homeContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 60px;
+  height: 500px;
+  background-image: url("/images/bg1.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: -1;
+  opacity: 0.9  ;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Left side (Heading) */
+.homeHeading {
+    margin-top: -380px;
+  max-width: 50%;
+  color: #ffffff;
+  backdrop-filter: blur(3px);
+}
+
+.homeHeading h3 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #e0f7fa;
+  margin-bottom: 12px;
+}
+
+.homeHeading h5 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #b2ebf2;
+}
+
+/* Right side (Search bar) */
+.homeWeatherSearch {
+    margin-top: -380px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 12px;
+  border-radius: 10px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.searchInput input {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  width: 350px;
+  font-size: 16px;
+  outline: none;
+  background-color: #fff;
+  color: #333;
+}
+
+.searchButton button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #147a5f;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.searchButton button:hover {
+  background-color: #379b81;
+}
+
+

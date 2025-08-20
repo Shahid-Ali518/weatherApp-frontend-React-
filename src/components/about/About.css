@@ -1,0 +1,72 @@
+.about-section {
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 15px;
+  backdrop-filter: blur(6px);
+  max-width: 900px;
+  margin: 40px auto;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+.about-content {
+  max-width: 800px;
+  text-align: center;
+}
+
+.about-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.about-text {
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.about-text span {
+  color: #1e88e5;
+  font-weight: bold;
+}
+
+.about-highlights {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.highlight-card {
+  background: #f5f9ff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #1565c0;
+  font-family: 'Manrope', sans-serif;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Smooth entrance animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
